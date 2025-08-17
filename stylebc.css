@@ -1,0 +1,21 @@
+body{
+    margin:20px;
+    
+}
+.card{
+
+    padding : 20px;
+    display : flex;
+    justify-content : space-around;
+    margin: 0px auto;
+    width:400px;
+    background-color: #DDA15E;
+    color:#bd6416;
+    border-bottom: 10px solid #283618;
+    font-family: 'Times New Roman', Times, serif
+    
+}
+
+.info{
+    text-align: center;
+}
